@@ -1,0 +1,13 @@
+com\cognodb\api\ApiModels$Workspace.class
+com\cognodb\api\ApiModels$Database.class
+com\cognodb\api\ApiModels$CreateCollection.class
+com\cognodb\api\ApiModels$Collection.class
+com\cognodb\api\ApiModels$CreateNamedResource.class
+com\cognodb\CognoDbApplication.class
+com\cognodb\service\CognoDbService.class
+com\cognodb\api\ApiModels$Document.class
+com\cognodb\api\ApiModels$ErrorResponse.class
+com\cognodb\api\CognoDbController.class
+com\cognodb\api\ApiExceptionHandler.class
+com\cognodb\api\ApiModels.class
+com\cognodb\api\package-info.class
